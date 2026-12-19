@@ -1,0 +1,138 @@
+palette K=0C0C12 H=1E2028 C=2C303C N=42485A M=F2E6D4 R=B03038
+
+# 无面信徒 12x15：宽檐礼帽 + 惨白无面 + 红线缝合，靠帽檐剪影立住
+pose stand
+...KKKKKK...
+..KHHHHHHK..
+..KHHHHHHK..
+KHHHHHHHHHHK
+.KKKKKKKKKK.
+..KMMMMMMK..
+..KMKMMKMK..
+..KMMMMMMK..
+..KMRRRRMK..
+...KMMMMK...
+..KCCCCCCK..
+.KCCCCCCCCK.
+.KCCCCCCCCK.
+..KCCCCCCK..
+..KKKKKKKK..
+end
+
+pose walkA
+...KKKKKK...
+..KHHHHHHK..
+..KHHHHHHK..
+KHHHHHHHHHHK
+.KKKKKKKKKK.
+..KMMMMMMK..
+..KMKMMKMK..
+..KMMMMMMK..
+..KMRRRRMK..
+...KMMMMK...
+..KCCCCCCK..
+.KCCCCCCCCK.
+.KCCCKKCCCK.
+..KCK..KCK..
+..KKK..KKK..
+end
+
+pose walkB
+...KKKKKK...
+..KHHHHHHK..
+..KHHHHHHK..
+KHHHHHHHHHHK
+.KKKKKKKKKK.
+..KMMMMMMK..
+..KMKMMKMK..
+..KMMMMMMK..
+..KMRRRRMK..
+...KMMMMK...
+..KCCCCCCK..
+.KCCCCCCCCK.
+.KCCCCCCCCK.
+...KCKCK....
+..KKKKKKK...
+end
+
+pose raise
+...KKKKKK..K
+..KHHHHHHK.K
+..KHHHHHHK.M
+KHHHHHHHHHHK
+.KKKKKKKKKK.
+..KMMMMMMK..
+..KMKMMKMK..
+..KMMMMMMK..
+..KMRRRRMK..
+...KMMMMK...
+..KCCCCCCK..
+.KCCCCCCCCW.
+.KCCCCCCCCK.
+..KCCCCCCK..
+..KKKKKKKK..
+end
+
+pose lunge
+...KKKKKK...
+..KHHHHHHK..
+..KHHHHHHK..
+KHHHHHHHHHHK
+.KKKKKKKKKK.
+..KMMMMMMK..
+..KMKMMKMK..
+..KMMMMMMK..
+..KMRRRRMK..
+...KMMMMK...
+..KCCCCCCK..
+KCCCCCCCCCK.
+.KCCCCCCCCK.
+..KCCCCCCK..
+..KKKKKKKK..
+end
+
+pose fallen
+............
+............
+............
+............
+............
+............
+............
+............
+............
+............
+..KKKKKKKKK.
+.KHHHHHHHHH.
+KMMMMMMMRMMK
+.KKKKKKKKKK.
+............
+end
+
+pose remains
+............
+............
+............
+............
+............
+............
+............
+............
+............
+..KMMK..KMMK
+.KKKKK..KKKK
+............
+............
+............
+............
+end
+
+slot 0 stand
+slot 1 stand:sy=0.97
+slot 2 raise
+slot 3 lunge
+slot 4 walkA
+slot 5 walkB
+slot 8 stand:sy=0.72
+slot 9 fallen
+slot 10 remains

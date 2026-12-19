@@ -1,0 +1,208 @@
+palette K=0B1016 D=263641 M=496474 L=86A0AC G=C59B4B g=72502C R=741D30 r=B23A48 E=FF5045
+
+# 24x24：扇形盔冠、纵向格栅面甲、圆形胸印、中央尖角战裙和长矛
+pose idle
+...K
+..KLK........KKKK
+.KLMLK.....KMMMMMMK
+..KMK.....KMLMLMLMMK
+...K.....KMLDMLDMLDMK
+...K......KMMMMMMMMK
+...K.......KDDDDDDK
+...K.......KDKKKKDK
+...K.......KDEKKEDK
+...K.......KDKMKMDK
+...K....KKKKDDDDDKKKK
+...K...KMLLMMMMMMMLLMK
+...K..KMDDMMMMMMMMMDDMK
+...K..KMDMGMMMMMMMGMDMK
+...K..KMKMMMGGGMMMMKMK
+...K...KKMMGKKKGMMKK
+...K....KMMMGGGMMMK
+...K....KMMKRRKMMK
+...K...KMMKRRRRKMMK
+...K...KMMKRRRRKMMK
+...K...KMMKRRRRKMMK
+...K...KDMKRrRKMDK
+...K...KDMKKRRKKMDK
+...K...KKKK.KR.KKKK
+end
+
+pose runA
+...K
+..KLK........KKKK
+.KLMLK.....KMMMMMMK
+..KMK.....KMLMLMLMMK
+...K.....KMLDMLDMLDMK
+...K......KMMMMMMMMK
+...K.......KDDDDDDK
+...K.......KDKKKKDK
+...K.......KDEKKEDK
+...K.......KDKMKMDK
+...K....KKKKDDDDDKKKK
+...K...KMLLMMMMMMMLLMK
+...K..KMDDMMMMMMMMMDDMK
+...K..KMDMGMMMMMMMGMDMK
+...K..KMKMMMGGGMMMMKMK
+...K...KKMMGKKKGMMKK
+...K....KMMMGGGMMMK
+...K....KMMKRRKMMK
+...K...KMMKRRRRKMMK
+...K..KMMKRRRRKMMK
+...K..KMMKRRRRKMMK
+...K..KDMKRrRKMDK
+...K..KDMKKRRKKMDK
+...K..KKKK.KR.KKKK
+end
+
+pose runB
+...K
+..KLK........KKKK
+.KLMLK.....KMMMMMMK
+..KMK.....KMLMLMLMMK
+...K.....KMLDMLDMLDMK
+...K......KMMMMMMMMK
+...K.......KDDDDDDK
+...K.......KDKKKKDK
+...K.......KDEKKEDK
+...K.......KDKMKMDK
+...K....KKKKDDDDDKKKK
+...K...KMLLMMMMMMMLLMK
+...K..KMDDMMMMMMMMMDDMK
+...K..KMDMGMMMMMMMGMDMK
+...K..KMKMMMGGGMMMMKMK
+...K...KKMMGKKKGMMKK
+...K....KMMMGGGMMMK
+...K....KMMKRRKMMK
+...K....KMMKRRRKMMK
+...K.....KMMRRRMMK
+...K.....KMMRRRMK
+...K.....KMDRrRDK
+...K.....KMDRRDK
+...K.....KKKKKK
+end
+
+pose attack2
+.......................K
+.....................KLK
+....................KLMLK
+.....................KMK
+..........KKKK.......K
+........KMMMMMMK....K
+......KMLMLMLMMMK..K
+.....KMLDMLDMLDMK.K
+......KMMMMMMMMK.KK
+.......KDDDDDDK.KMLK
+.......KDKKKKDKKMLLK
+.......KDEKKEDKMLLMLK
+.......KDKMKMDK.KMLK
+....KKKKDDDDDKKKK.K
+...KMLLMMMMMMMLLMK
+..KMDDMMMMMMMMMDDMK
+..KMDMGMMMMMMMGMDMK
+..KMKMMMGGGMMMMKMK
+...KKMMGKKKGMMKK
+....KMMMGGGMMMK
+...KMMKRRRRKMMK
+...KMMKRRRRKMMK
+...KDMKRrRKMDK
+...KKKK.KR.KKKK
+end
+
+pose die1
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+.......KDDDDDDK
+.......KDEKKEDK
+....KKKKDDDDDKKKK
+...KMLLMMMMMMMLLMK
+..KMDDMMMMMMMMMDDMK
+..KMDMGMMMMMMMGMDMK
+..KMKMMMGGGMMMMKMK
+...KKMMGKKKGMMKK
+...KMMKRRRRKMMK
+...KDMKRrRKMDK
+...KKKK.KR.KKKK
+end
+
+pose die2
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+..........KKKK
+........KMMMMMMK
+.......KDDDDDDK
+......KKDKKKKDKK
+.....KMDDEKKEDDMK
+....KMDMMMMMMMMMDMK
+.....KMMMGGGMMMK
+.....KMMKRRKMMK
+....KKKKKRRKKKKK
+end
+
+pose die3
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+...KKK....KKKKKK
+..KMDDKKKKMDDDDK
+..KMMGGGGGMMRRK
+...KKKKKKKKKKKK
+end
+
+slot 0 idle
+slot 1 idle:dy=1
+slot 2 runA
+slot 3 runB
+slot 4 runA:dy=1
+slot 5 runB:dy=1
+slot 6 runA:dx=1
+slot 7 runB:dx=-1
+slot 8 idle
+slot 9 attack2
+slot 10 attack2:dx=-1
+slot 11 die1
+slot 12 die2
+slot 13 die3
+slot 14 die3:dy=1
+slot 15 idle

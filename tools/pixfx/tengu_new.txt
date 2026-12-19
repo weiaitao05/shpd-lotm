@@ -1,0 +1,235 @@
+palette K=07090D F=1D202A f=414550 R=9E1D2C r=E04A52 W=D9E5EA w=8296A3 C=C12E3C
+
+# 24x24：小型赤红长喙面具、分层鸦羽、红绳与双刀，避免大头幼态
+pose idle
+...........KK
+..........KRRK
+.........KRRRRK
+........KRRRRRRK
+........KRKRRKRK
+........KRKRRKrK
+........KRRRRRRK
+.........KRRRRK
+...KK....KRRK....KK
+..KKFFKK.KRRK.KKFFKK
+.KFFfFFKKKRRKKKFFfFFK
+KFFFFFFFKRRKFFFFFFFK
+.KFFFFFFFKKFFFFFFFFK
+..KFFFfFFFKKFFFfFFFK
+..W.KFFKRRRRRRKFFK.W
+...WKFFKRRCCRRKFFKW
+....KFFFKRRKFFFK
+.....KFfFFKKFFfFK
+.....KFfFKKKFfFK
+....KFfFK.KFfFK
+....KFfFK.KFfFK
+....KFfK...KFfK
+...KFfFK...KFfFK
+...KKKK.....KKKK
+end
+
+pose runA
+...........KK
+..........KRRK
+.........KRRRRK
+........KRRRRRRK
+........KRKRRKRK
+........KRKRRKrK
+........KRRRRRRK
+.........KRRRRK
+...KK....KRRK....KK
+..KKFFKK.KRRK.KKFFKK
+.KFFfFFKKKRRKKKFFfFFK
+KFFFFFFFKRRKFFFFFFFK
+.KFFFFFFFKKFFFFFFFFK
+..KFFFfFFFKKFFFfFFFK
+..W.KFFKRRRRRRKFFK.W
+...WKFFKRRCCRRKFFKW
+....KFFFKRRKFFFK
+.....KFfFFKKFFfFK
+.....KFfFKKKFfFK
+....KFFFKKFFFK
+....KFfFK.KFfFK
+...KFFFK...KFFK
+...KFFFK....KFFFK
+...KKKK......KKKK
+end
+
+pose runB
+...........KK
+..........KRRK
+.........KRRRRK
+........KRRRRRRK
+........KRKRRKRK
+........KRKRRKrK
+........KRRRRRRK
+.........KRRRRK
+...KK....KRRK....KK
+..KKFFKK.KRRK.KKFFKK
+.KFFfFFKKKRRKKKFFfFFK
+KFFFFFFFKRRKFFFFFFFK
+.KFFFFFFFKKFFFFFFFFK
+..KFFFfFFFKKFFFfFFFK
+..W.KFFKRRRRRRKFFK.W
+...WKFFKRRCCRRKFFKW
+....KFFFKRRKFFFK
+.....KFfFFKKFFfFK
+.....KFfFKKKFfFK
+.....KFFFKFFFK
+......KFFKFFK
+......KFFKFFK
+.....KFFFKFFFK
+.....KKKKKKKK
+end
+
+pose attack1
+...........KK
+..........KRRK
+.........KRRRRK
+........KRRRRRRK
+........KRKRRKRK
+........KRKRRKrK
+........KRRRRRRK
+.........KRRRRK
+...KK....KRRK....KK
+..KKFFKK.KRRK.KKFFKK
+.KFFfFFKKKRRKKKFFfFFK
+KFFFFFFFKRRKFFFFFFFK
+.KFFFFFFFKKFFFFFFFFK
+.WKFFFFFKRRKFFFFFKW
+..W.KFFKRRRRRRKFFK.W
+...WKFFKRRCCRRKFFKW
+....KFFFKRRKFFFK
+.....KFfFFKKFFfFK
+.....KFfFKKKFfFK
+....KFfFK.KFfFK
+....KFfFK.KFfFK
+....KFfK...KFfK
+...KFfFK...KFfFK
+...KKKK.....KKKK
+end
+
+pose attack2
+...........KK
+..........KRRK
+.........KRRRRK
+........KRRRRRRK
+........KRKRRKRK
+........KRKRRKrK
+........KRRRRRRK
+.........KRRRRK
+...KK....KRRK....KK
+..KKFFKK.KRRK.KKFFKK
+.KFFfFFKKKRRKKKFFfFFK
+KFFFFFFFKRRKFFFFFFFK
+.KFFFFFFFKKFFFFFFFFK
+W..KFFFfFFFKKFFFfFFFK..W
+.W...KFFKRRRRRRKFFK...W
+..W.KFFKRRCCRRKFFK.W
+...WKFFKRRRRRRKFFKW
+....WFFFKRRKFFFW
+.....WFFFKKKFFFW
+......WFK.KFW
+......W.....W
+.....W.......W
+....W.........W
+........................
+end
+
+pose die1
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+.........KRRRRK
+...KK....KRRK....KK
+..KKFFKK.KRRK.KKFFKK
+.KFFfFFKKKRRKKKFFfFFK
+KFFFFFFFKRRKFFFFFFFK
+.KFFFFFFFKKFFFFFFFFK
+..KFFFfFFFKKFFFfFFFK
+..W.KFFKRRRRRRKFFK.W
+...WKFFKRRCCRRKFFKW
+....KFFFKRRKFFFK
+.....KFfFFKKFFfFK
+.....KFfFKKKFfFK
+....KFfFK.KFfFK
+....KFfFK.KFfFK
+....KFfK...KFfK
+...KFfFK...KFfFK
+...KKKK.....KKKK
+end
+
+pose die2
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........KRRRRRRK
+.......KRRKKRRK
+..KK...KRrKKrRK...KK
+.KFFKK.KRRRRRRK.KKFFK
+KFFFFFKKRRCCRRKKFFFFFK
+.KFFFFFFFKKFFFFFFFFK
+..KFFFfFFFKKFFFfFFFK
+...KFFFKRRRRKFFFK
+....KFFFKKKFFFK
+....KFfFK.KFfFK
+....KFfK...KFfK
+....KKK.....KKK
+end
+
+pose die3
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+....KK.............KK
+..KKFFKK..KRRK..KKFFKK
+.KFFfFFKKKRRKKKFFfFFK
+KFFFFFFFKRRKFFFFFFFK
+.KFFFFFFFKKFFFFFFFFK
+..KKKKKKKRRKKKKKKK
+end
+
+slot 0 idle
+slot 1 idle:dy=1
+slot 2 runA
+slot 3 runB
+slot 4 runA:dy=-1
+slot 5 runB:dy=-1
+slot 6 attack1
+slot 7 attack2
+slot 8 die1
+slot 9 die2
+slot 10 die3
+slot 11 idle
+slot 12 idle
+slot 13 idle
+slot 14 idle
+slot 15 idle

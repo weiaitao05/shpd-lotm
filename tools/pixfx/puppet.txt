@@ -1,0 +1,126 @@
+palette K=101014 S=F6EEDC M=C9B99A C=323642 N=4A5464 W=D8A45C
+
+# 秘偶：秃头木偶，惨白木质头 + 深色扣领外套 + 黄铜球关节 + 木质细腿
+# 12x15 原生像素，Q 版大头保证 1x 可读
+pose idle
+..KKKKKKKK..
+..KSSSSSSK..
+..KSSSSSSK..
+..KSKSSKSK..
+..KSSSSSSK..
+..KSSSMSSK..
+..KSSSSSSK..
+...KKKKKK...
+..KCCCCCCK..
+.KCCWCCWCCK.
+.KWCCCCCCWK.
+..KCCCCCCK..
+..KWWKWWK...
+..KWWKWWK...
+..KKK.KKK...
+end
+
+pose walkA
+..KKKKKKKK..
+..KSSSSSSK..
+..KSSSSSSK..
+..KSKSSKSK..
+..KSSSSSSK..
+..KSSSMSSK..
+..KSSSSSSK..
+...KKKKKK...
+..KCCCCCCK..
+.KCCWCCWCCK.
+.KWCCCCCCWK.
+..KCCCCCCK..
+..KWWK.KWWK.
+..KWWK.KWWK.
+.KKKK..KKKK.
+end
+
+pose walkB
+..KKKKKKKK..
+..KSSSSSSK..
+..KSSSSSSK..
+..KSKSSKSK..
+..KSSSSSSK..
+..KSSSMSSK..
+..KSSSSSSK..
+...KKKKKK...
+..KCCCCCCK..
+.KCCWCCWCCK.
+.KWCCCCCCWK.
+..KCCCCCCK..
+...KWWWWK...
+...KWWWWK...
+...KKKKKK...
+end
+
+pose raise
+..KKKKKKKK..
+..KSSSSSSK..
+..KSSSSSSK..
+..KSKSSKSK..
+..KSSSSSSK..
+..KSSSMSSK..
+..KSSSSSSK..
+...KKKKKK...
+..KCCCCCCK..
+.KCCWCCWCCCK
+.KWCCCCCCWKK
+..KCCCCCCK..
+..KWWKWWK...
+..KWWKWWK...
+..KKK.KKK...
+end
+
+pose fallen
+............
+............
+............
+............
+............
+............
+............
+............
+............
+............
+..KKKKKKKK..
+..KSSSSSSK..
+..KSKKSKSK..
+..KSMMMMSK..
+..KKKKKKKK..
+end
+
+pose pieces
+............
+............
+............
+............
+............
+............
+............
+............
+............
+............
+............
+..WWK..SSK..
+.KWWWK.KSSK.
+..KKK...KK..
+............
+end
+
+slot 0 idle
+slot 1 idle:sy=0.92
+slot 2 idle
+slot 3 idle:sy=0.92
+slot 4 walkA
+slot 5 walkB
+slot 6 walkA:sy=0.96
+slot 7 walkB:sy=0.96
+slot 8 raise
+slot 9 raise:sy=0.96
+slot 10 idle
+slot 12 idle:sy=0.68
+slot 13 fallen
+slot 14 pieces

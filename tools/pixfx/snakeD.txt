@@ -1,0 +1,73 @@
+palette K=0A0E10 A=D8D9D2 B=A8ABA4 G=B4FFA8 T=1F6B62 R=B32A3C W=FFFFFF
+
+# snake candidate D 12x11 flared hood, top wide, fanged maw
+pose S1
+...KKKKKK...
+..KAAAAAAK..
+.KAAAAAAAAK.
+KAAAAAAAAAAK
+KAAKKAAKKAAK
+KAAAGAAAGAAK
+.KKKKAAKKKK.
+...KWKKWK...
+...KRRRRK...
+..KKTTTTKK..
+.KBBKKKKBBK.
+end
+
+pose S2
+............
+...KKKKKK...
+..KAAAAAAK..
+.KAAAAAAAAK.
+KAAKKAAKKAAK
+KAAAGAAAGAAK
+.KKKKAAKKKK.
+...KWKKWK...
+...KRRRRK...
+..KKTTTTKK..
+.KBBKKKKBBK.
+end
+
+pose maw
+...KKKKKK...
+..KAAAAAAK..
+.KAAAAAAAAK.
+KAAAAAAAAAAK
+KAAKKAAKKAAK
+KAAAGAAAGAAK
+.KKKKAAKKKK.
+...KWKKWK...
+..KRRRRRRK..
+..KTTRRTTK..
+.KBBKKKKBBK.
+end
+
+pose dead
+............
+............
+............
+............
+...KKKKKK...
+..KAAAAAAK..
+.KAKKAAKKAK.
+.KKKKKKKKKK.
+.KBBKKKKBBK.
+.KKKKKKKKKK.
+............
+end
+
+slot 0 S1
+slot 1 S2
+slot 2 S1
+slot 3 S1:dy=-1
+slot 4 S1:dx=1
+slot 5 S2:dx=-1
+slot 6 S1:dy=1
+slot 7 S2:dy=1
+slot 8 maw
+slot 9 maw:dy=-1
+slot 10 maw
+slot 11 dead
+slot 12 dead
+slot 13 dead:dy=1

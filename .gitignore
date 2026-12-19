@@ -1,0 +1,36 @@
+# Built application files
+*.apk
+
+# Files for the Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Gradle build files
+.gradle/
+build/
+release/
+
+# Local browser-test artifacts
+.playwright-cli/
+output/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+#intellij project files
+*.iml
+*.idea
+
+# 大体积构建 / 打包产物（不入库）
+dist/
+tmp_img/
+.tmp_repng/
+*.zip
+*.jks
+*.keystore
+
+# AI 出图中间产物（脚本与成品图集仍入库）
+tools/pixfx/style_transfer/gen/
+tools/pixfx/style_transfer/anim_ref_*.png
